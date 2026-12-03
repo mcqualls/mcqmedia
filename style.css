@@ -8,8 +8,8 @@
   --brass: #d9a441;     /* helmet bands, small labels */
   --bone: #f1e8da;      /* main text */
   --ash: #b9b0c6;       /* secondary text */
-  --font-display: "Pixelify Sans", "Courier New", monospace;
-  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-body: Georgia, "Times New Roman", serif;
   color-scheme: dark;
 }
 
@@ -53,7 +53,7 @@ p { margin: 0; }
 .site-header { border-bottom: 1px solid var(--dusk-line); }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding-block: 16px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--bone); text-decoration: none; font-family: var(--font-display); font-size: 1.35rem; }
-.brand-mark { width: 34px; height: 34px; border: 2px solid var(--brass); display: grid; place-items: center; font-size: 0.8rem; color: var(--brass); letter-spacing: 0.04em; }
+.brand-mark { width: 34px; height: 34px; border: 2px solid var(--brass); display: grid; place-items: center; font-size: 0.7rem; color: var(--brass); letter-spacing: 0; }
 .site-nav { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 0.95rem; }
 .site-nav a { color: var(--ash); text-decoration: none; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--bone); }
