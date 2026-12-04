@@ -122,3 +122,7 @@ section + section { border-top: 1px solid var(--dusk-line); }
 @media (prefers-reduced-motion: no-preference) {
   .btn { transition: background-color 120ms ease; }
 }
+
+/* Home hero: the wide logo stands in for the "MCQ Media" heading */
+.hero-logo { line-height: 0; }
+.hero-logo img { width: min(100% + 10px, 530px); margin-left: -10px; height: auto; filter: drop-shadow(0 2px 10px rgba(0,0,0,0.6)); }
