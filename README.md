@@ -6,7 +6,8 @@ Static site for mcqmediallc.com, built for GitHub Pages. No build step is needed
 - `index.html`: studio home
 - `beards-of-iron.html`: game page
 - `support.html`: support email and FAQ (Apple requires a support URL)
-- `privacy.html`: privacy policy (Apple and Google require a privacy policy URL)
+- `privacy.html`: privacy policy for the 13+ games (Apple and Google require a privacy policy URL)
+- `bumper-crop-privacy.html`: Bumper Crop privacy policy (all ages, child-directed ads), linked from privacy.html and the home page
 - `style.css`, `img/`: shared styles and art taken from the game
 - `CNAME`: tells GitHub Pages to serve the site at mcqmediallc.com
 
