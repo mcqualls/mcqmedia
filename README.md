@@ -7,6 +7,7 @@ Static site for mcqmediallc.com, built for GitHub Pages. No build step is needed
 - `beards-of-iron.html`: game page
 - `support.html`: support email and FAQ (Apple requires a support URL)
 - `privacy.html`: privacy policy (Apple and Google require a privacy policy URL)
+- `abaddon-all-hope-privacy.html`: Abaddon All Hope privacy and security page (13+), linked from privacy.html and the game page
 - `style.css`, `img/`: shared styles and art taken from the game
 - `CNAME`: tells GitHub Pages to serve the site at mcqmediallc.com
 
