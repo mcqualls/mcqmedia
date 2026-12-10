@@ -14,7 +14,8 @@ Static site for mcqmediallc.com, built for GitHub Pages. No build step is needed
 - [ ] Fill in `[EFFECTIVE DATE]` in privacy.html.
 - [ ] The privacy policy describes the planned launch setup: Google AdMob rewarded ads, the iPhone tracking prompt, and Apple in-app purchases. If the game launches without ads or purchases, remove those parts. Don't publish claims the game doesn't match yet.
 - [ ] The support FAQ mentions a Restore Purchases button in the Shop. Add that button before launch, or edit the FAQ.
-- [x] Age: Chris confirmed (2026-11-19) the game is not directed to children under 13. Pick a matching App Store age rating.
+- [x] Age: Chris confirmed (2026-11-19) Beards of Iron and Abaddon All Hope are not directed to children under 13. Pick a matching App Store age rating.
+- [x] Age: Chris confirmed (2026-12-06) Upper Valley is for all ages (Apple 4+, Google "Everyone"), as a general-audience app, not the Kids category or Designed for Families.
 - [ ] Optional: have a lawyer look over the privacy policy.
 
 ## Putting it on GitHub Pages
