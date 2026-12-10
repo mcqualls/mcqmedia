@@ -134,3 +134,13 @@ section + section { border-top: 1px solid var(--dusk-line); }
 .hero-studio .hero-logo img { margin-left: 0; width: min(100%, 560px); }
 .hero-studio .lede { max-width: 48ch; text-wrap: balance; }
 #games { scroll-margin-top: 8px; }
+
+/* Newsletter signup (Buttondown embed form) */
+.signup { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; max-width: 520px; }
+.signup input[type="email"] { flex: 1 1 240px; min-width: 0; padding: 12px 14px; font: inherit; font-size: 16px; color: var(--bone); background: var(--dusk); border: 1px solid var(--dusk-line); border-radius: 2px; }
+.signup input[type="email"]:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+.signup .btn { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+.small { font-size: 0.9rem; }
+.prose p.small { margin-top: 12px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+#news { scroll-margin-top: 8px; }
