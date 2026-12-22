@@ -164,3 +164,16 @@ section + section { border-top: 1px solid var(--dusk-line); }
 .steps li { counter-increment: step; position: relative; padding-left: 48px; color: var(--ash); }
 .steps li::before { content: counter(step); position: absolute; left: 0; top: -2px; width: 32px; height: 32px; border-radius: 50%; background: var(--ember); color: var(--night); font-family: var(--font-display); font-weight: 600; display: grid; place-items: center; }
 .steps li strong { color: var(--bone); }
+
+/* Games menu in the site header: every game, and Sotter's own pages */
+.nav-menu { position: relative; }
+.nav-menu summary { list-style: none; cursor: pointer; color: var(--ash); }
+.nav-menu summary::-webkit-details-marker { display: none; }
+.nav-menu summary::after { content: " \25BE"; font-size: 0.8em; }
+.nav-menu summary:hover, .nav-menu summary.active, .nav-menu[open] summary { color: var(--bone); }
+.nav-drop { position: absolute; right: 0; top: calc(100% + 10px); z-index: 20; min-width: 210px; display: grid; padding: 8px 0; background: var(--dusk); border: 1px solid var(--dusk-line); box-shadow: 0 10px 30px rgba(0,0,0,0.45); }
+.nav-drop a { padding: 8px 16px; white-space: nowrap; }
+.nav-drop a:hover, .nav-drop a[aria-current="page"] { background: var(--dusk-line); color: var(--bone); }
+.nav-drop .nav-head { padding: 10px 16px 4px; border-top: 1px solid var(--dusk-line); margin-top: 6px; font-family: var(--font-display); color: var(--brass); font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.nav-drop a.sub { padding-left: 28px; }
+@media (max-width: 640px) { .nav-drop { right: 50%; transform: translateX(50%); } }
