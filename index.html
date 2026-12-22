@@ -20,7 +20,18 @@
       <a class="brand" href="index.html"><img class="brand-logo" src="img/mcq-media-logo.svg" alt="MCQ Media LLC" width="211" height="61"></a>
       <nav class="site-nav" aria-label="Main">
         <a href="index.html" aria-current="page">Home</a>
-        <a href="index.html#games">Games</a>
+        <details class="nav-menu">
+          <summary>Games</summary>
+          <div class="nav-drop">
+            <a href="index.html#games">All games</a>
+            <a href="beards-of-iron.html">Beards of Iron</a>
+            <a href="abaddon-all-hope.html">Abaddon All Hope</a>
+            <a href="upper-valley.html">Upper Valley</a>
+            <span class="nav-head">Sotter</span>
+            <a class="sub" href="sotter.html">How to play</a>
+            <a class="sub" href="sotter-history.html">History</a>
+          </div>
+        </details>
         <a href="support.html">Support</a>
         <a href="privacy.html">Privacy</a>
       </nav>
@@ -67,7 +78,7 @@
           <div class="body">
             <h3>Sotter</h3>
             <p>It is the end of the Rogue War, and the Unified Earth's last line is a squad of blue Gen 11 clone troopers. Hold five lanes against rogue Spartans, Hto'mli Wke warriors, and the zealots of Orichalcum.</p>
-            <a class="btn" href="sotter-history.html">Read the history</a>
+            <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="sotter.html">How to play</a><a class="btn" href="sotter-history.html">History</a></div>
           </div>
         </div>
         <div class="game-card" style="margin-top:20px">
@@ -114,5 +125,10 @@
       </nav>
     </div>
   </footer>
+  <script>
+    // Close the Games menu when you tap elsewhere or press Escape.
+    document.addEventListener('click', e => document.querySelectorAll('details.nav-menu[open]').forEach(d => { if (!d.contains(e.target)) d.open = false; }));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('details.nav-menu[open]').forEach(d => d.open = false); });
+  </script>
 </body>
 </html>
