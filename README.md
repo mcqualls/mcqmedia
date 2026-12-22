@@ -16,6 +16,7 @@ Static site for mcqmediallc.com, built for GitHub Pages. No build step is needed
 - [ ] The support FAQ mentions a Restore Purchases button in the Shop. Add that button before launch, or edit the FAQ.
 - [x] Age: Chris confirmed (2026-11-19) Beards of Iron and Abaddon All Hope are not directed to children under 13. Pick a matching App Store age rating.
 - [x] Age: Chris confirmed (2026-12-06) Upper Valley is for all ages (Apple 4+, Google "Everyone"), as a general-audience app, not the Kids category or Designed for Families.
+- [ ] Sotter: the policy says it sends Firebase Analytics play stats with no ad ids, has a Share play stats switch, and has no ads or purchases yet. Update the Sotter section before ads or purchases ship.
 - [ ] Optional: have a lawyer look over the privacy policy.
 
 ## Putting it on GitHub Pages
